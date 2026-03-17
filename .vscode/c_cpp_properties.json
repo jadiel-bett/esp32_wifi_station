@@ -36,7 +36,9 @@
                 "C:/esp/v5.5.3/esp-idf/components/esp_partition/include",
                 "C:/esp/v5.5.3/esp-idf/components/esp_wifi/include",
                 "${workspaceFolder}/build/config",
-                "C:/esp/v5.5.3/esp-idf/components/esp_timer/include"
+                "C:/esp/v5.5.3/esp-idf/components/esp_timer/include",
+                "${workspaceFolder}/components/wifi_manager/include",
+                "${workspaceFolder}/components/charger_logic/include"
             ],
             "browse": {
                 "path": [
