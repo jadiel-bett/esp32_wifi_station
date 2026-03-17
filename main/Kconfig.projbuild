@@ -1,17 +1,25 @@
-menu "Example Configuration"
+menu "Charge Point Reporter Configuration"
 
     config ESP_WIFI_SSID
         string "WiFi SSID"
-        default "myssid"
+        default "chaji-station"
         help
-            SSID (network name) for the example to connect to.
+            SSID (network name) for the Charge Point Reporter to connect to.
 
     config ESP_WIFI_PASSWORD
         string "WiFi Password"
-        default "mypassword"
+        default "chajipassword"
         help
-            WiFi password (WPA or WPA2) for the example to use.
+            WiFi password (WPA or WPA2) for the Charge Point Reporter to use.
+    
+    config MQTT_BROKER_URL
+        string "MQTT Broker URL"
+        default "mqtt://broker.hivemq.com"
 
+    config CHAJI_DEVICE_ID
+        string "Device ID"
+        default "CHJ-001"
+    
     choice ESP_WIFI_SAE_MODE
         prompt "WPA3 SAE mode selection"
         default ESP_STATION_EXAMPLE_WPA3_SAE_PWE_BOTH
