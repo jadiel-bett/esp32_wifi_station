@@ -33,7 +33,10 @@
                 "C:/esp/v5.5.3/esp-idf/components/lwip/lwip/src/include",
                 "C:/esp/v5.5.3/esp-idf/components/esp_netif/include",
                 "C:/esp/v5.5.3/esp-idf/components/nvs_flash/include",
-                "C:/esp/v5.5.3/esp-idf/components/esp_partition/include"
+                "C:/esp/v5.5.3/esp-idf/components/esp_partition/include",
+                "C:/esp/v5.5.3/esp-idf/components/esp_wifi/include",
+                "${workspaceFolder}/build/config",
+                "C:/esp/v5.5.3/esp-idf/components/esp_timer/include"
             ],
             "browse": {
                 "path": [
