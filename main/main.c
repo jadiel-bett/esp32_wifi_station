@@ -6,6 +6,7 @@
 #include "wifi_manager.h"
 #include "charger_logic.h"
 #include "esp_log.h"
+#include <stdlib.h>
 
 
 static QueueHandle_t state_queue; // Queue for state changes
@@ -20,7 +21,7 @@ void mqtt_task(void *pvParameters) {
         cJSON_AddNumberToObject(payload, "voltage_V", 220 + (rand() % 20)); // Random walk
         
         charge_state_t current_state = charger_get_state();
-        cJSON_AddStringToObject(payload, "charge_state", current_state == CHARGING ? "CHARGING" : (current_state == FAULT ? "FAULT" : "IDLE"));
+        cJSON_AddStringToObject(payload, "charge_state", current_state == STATE_CHARGING ? "CHARGING" : (current_state == STATE_FAULT ? "FAULT" : "IDLE"));
 
         char *json_str = cJSON_PrintUnformatted(payload);
         esp_mqtt_client_publish(mqtt_client, "chaji/charger/" CONFIG_CHAJI_DEVICE_ID "/status", json_str, 0, 1, 0);
